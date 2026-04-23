@@ -14,6 +14,8 @@
 "subtitle_text_recognition" = "Run OCR on the previously scanned or imported (PDF or Image) document and get the recognized text.";
 "title_PDF_generating" = "Generate PDF Document";
 "subtitle_PDF_generating" = "Generate a searchable (includes recognized text) PDF document out of the scanned pages or imported image.";
+"title_image_export" = "Image Export";
+"subtitle_image_export" = "Export each scanned or imported document page as a JPG image file.";
 "title_settings" = "Settings";
 "subtitle_settings" = "Configure color, scanner and editing of the Docutain SDK.";
 "input_option_message" = "First, scan or import a document.";

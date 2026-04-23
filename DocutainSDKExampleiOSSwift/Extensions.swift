@@ -12,6 +12,10 @@ internal extension String{
     func localized() -> Self{
         return NSLocalizedString(self, comment: "")
     }
+
+    func localized(defaultValue: String) -> Self{
+        return NSLocalizedString(self, tableName: nil, bundle: .main, value: defaultValue, comment: "")
+    }
 }
 
 internal extension NSObject {
